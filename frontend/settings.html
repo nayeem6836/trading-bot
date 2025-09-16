@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Settings</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header><h1>User Settings</h1></header>
+  <form id="settingsForm">
+    <label for="apiKeyInput">API Key:</label>
+    <input type="text" id="apiKeyInput" placeholder="Enter your API Key" />
+
+    <label for="redirectInput">Redirect URI:</label>
+    <input type="text" id="redirectInput" placeholder="Enter Registered Redirect URI" />
+
+    <label for="sandboxToggle">Use Sandbox Mode:</label>
+    <input type="checkbox" id="sandboxToggle" />
+
+    <button type="submit">Save Settings</button>
+  </form>
+
+  <script src="js/settings.js"></script>
+</body>
+</html>
